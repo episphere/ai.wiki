@@ -1,6 +1,6 @@
 Some links from DCEG's risk modelling meeting June 2019
 
-BCRAT
+## BCRAT
 
 https://bcrisktool.cancer.gov
 
@@ -12,6 +12,9 @@ GAIL
 
 https://academic.oup.com/jnci/article/98/17/1172/2521784
 
+Gail MH, Pfeiffer RM (2018) J Natl Cancer Inst. 2018 Sep 1;110(9):994-1002. doi: 10.1093/jnci/djy013.
+Breast Cancer Risk Model Requirements for Counseling, Prevention, and Screening. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6136930/
+
 PLCO
 
 https://prevention.cancer.gov/major-programs/prostate-lung-colorectal
@@ -19,3 +22,4 @@ https://prevention.cancer.gov/major-programs/prostate-lung-colorectal
 BOADICEA
 
 https://ccge.medschl.cam.ac.uk/boadicea/
+
