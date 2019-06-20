@@ -2,4 +2,4 @@ Welcome to the ai wiki!
 
 Topics
 
-Risk modelling
+[Risk modeling](https://github.com/episphere/ai/wiki/cancer-risk-modeling)
