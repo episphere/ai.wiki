@@ -23,3 +23,6 @@ https://prevention.cancer.gov/major-programs/prostate-lung-colorectal
 
 https://ccge.medschl.cam.ac.uk/boadicea/
 
+### iCARE
+
+https://rdrr.io/github/wheelerb/iCARE/man/iCARE.html
